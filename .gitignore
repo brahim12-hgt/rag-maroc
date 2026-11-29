@@ -1,0 +1,27 @@
+# Secrets : ne jamais publier
+.env
+.env.*
+!.env.example
+
+# Environnement virtuel Python
+.venv/
+venv/
+env/
+
+# Fichiers générés par Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Données du projet (documents téléchargés et fichiers produits)
+data/raw/
+data/processed/
+data/chunks.jsonl
+
+# Éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
